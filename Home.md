@@ -1,6 +1,6 @@
 ## References
-- [https://www.garykessler.net/library/file_sigs.html](FILE SIGNATURES TABLE)
-- [http://www.webmaster-toolkit.com/mime-types.html](Mime Types)
+- [FILE SIGNATURES TABLE](https://www.garykessler.net/library/file_sigs.html)
+- [Mime Types](http://www.webmaster-toolkit.com/mime-types.html)
 - Simple class to automatically detect text file encoding, with English-biased "best guess" heuristic based on byte patterns in the absence of BOM at [https://gist.github.com/TaoK/945127](TextFileEncodingDetector.cs)
 - [filetypes project](https://github.com/mjolka/filetypes)
 - [MimeDetect project](https://github.com/MeaningOfLights/MimeDetect)
